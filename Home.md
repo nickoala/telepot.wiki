@@ -2,7 +2,7 @@
 
 I am in the process of updating documentations. **Those on this page are not 100% up-to-date.** Long-time users should be able to discern the additions by looking at **[changelog](https://github.com/nickoala/telepot/blob/master/CHANGELOG.md)**. **For newcomers, all stuff on this page still applies**, although discussions on new features are lacking. Expect complete documentations in coming days.
 
-### Recent changes
+## Recent changes
 
 **8.1 (2016-05-26)**
 
@@ -24,6 +24,6 @@ I am in the process of updating documentations. **Those on this page are not 100
 - Added `InlineUserHandler` to capture only inline-related messages.
 - Async version uses `async`/`await`, stops supporting Python 3.4, works on Python 3.5+ from now on.
 
-**[Go to full changelog »](https://github.com/nickoala/telepot/blob/master/CHANGELOG.md)**
+**[Go to full changelog »](https://github.com/nickoala/telepot/wiki/Changelog)**
 
 ------
