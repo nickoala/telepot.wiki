@@ -1,3 +1,7 @@
+> [Home](Home) ▸ **Reference**
+
+## `telepot`
+
 **[telepot](#telepot)**
 - [Bot](#telepot-Bot)
 - [SpeakerBot](#telepot-SpeakerBot)
@@ -59,6 +63,8 @@
 - [TelepotException](#telepot-exception-TelepotException)
 - [BadHTTPResponse](#telepot-exception-BadHTTPResponse)
 - [TelegramError](#telepot-exception-TelegramError)
+
+## `telepot.async`
 
 **[telepot.async](#telepot-async)** (Python 3.5+)
 - [Bot](#telepot-async-Bot)
