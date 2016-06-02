@@ -1,5 +1,3 @@
-# telepot changelog
-
 ## 8.1 (2016-05-26)
 
 - Added flavor `edited_chat` and handler function `on_edited_chat_message`
