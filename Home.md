@@ -25,5 +25,3 @@ I am in the process of updating documentations. **Those on this page are not 100
 - Async version uses `async`/`await`, stops supporting Python 3.4, works on Python 3.5+ from now on.
 
 **[Go to full changelog »](https://github.com/nickoala/telepot/wiki/Changelog)**
-
-------
