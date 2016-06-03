@@ -1,6 +1,6 @@
 > **Reference**
 
-## `telepot` Module
+## `telepot` module
 
 **[telepot](https://github.com/nickoala/telepot/wiki/Telepot-Module)**
 - [Bot](https://github.com/nickoala/telepot/wiki/Telepot-Module#telepot-Bot)
