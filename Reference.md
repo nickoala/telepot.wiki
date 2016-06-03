@@ -1,12 +1,12 @@
 > **Reference**
 
-## `telepot`
+## `telepot` Module
 
-**[telepot](#telepot)**
-- [Bot](#telepot-Bot)
-- [SpeakerBot](#telepot-SpeakerBot)
-- [DelegatorBot](#telepot-DelegatorBot)
-- [Functions](#telepot-functions)
+**[telepot](https://github.com/nickoala/telepot/wiki/Telepot-Module)**
+- [Bot](https://github.com/nickoala/telepot/wiki/Telepot-Module#telepot-Bot)
+- [SpeakerBot](https://github.com/nickoala/telepot/wiki/Telepot-Module#telepot-SpeakerBot)
+- [DelegatorBot](https://github.com/nickoala/telepot/wiki/Telepot-Module#telepot-DelegatorBot)
+- [Functions](https://github.com/nickoala/telepot/wiki/Telepot-Module#telepot-functions)
 
 **[telepot.namedtuple](#telepot-namedtuple)**
 - [Convert dictionary to namedtuple](#telepot-namedtuple-convert)
@@ -64,7 +64,7 @@
 - [BadHTTPResponse](#telepot-exception-BadHTTPResponse)
 - [TelegramError](#telepot-exception-TelegramError)
 
-## `telepot.async`
+## `telepot.async` module
 
 **[telepot.async](#telepot-async)** (Python 3.5+)
 - [Bot](#telepot-async-Bot)
